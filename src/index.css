@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* Modeva official premium color system */
+  --color-primary: #0B0B0F;
+  --color-secondary: #F6F1E8;
+  --color-accent: #7C5CFF;
+  --color-highlight: #D4AF37;
+  --color-neutral-gray: #A0A0A0;
+
+  /* Premium neutral palette for Modeva fashion style - Geometric Balance */
+  --color-beige-50: #F6F1E8; /* Maps soft ivory */
+  --color-beige-100: #FAF8F5;
+  --color-beige-200: #EAE6DF;
+  --color-beige-300: #DDD8CF;
+  --color-charcoal-800: #2C2C2C;
+  --color-charcoal-900: #0B0B0F; /* Maps primary deep black */
+  --color-gold-500: #D4AF37; /* Maps highlight gold */
+  --color-gold-600: #AB8351;
+  --color-gold-700: #8E6A3D;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-beige-50);
+  color: var(--color-charcoal-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom smooth transitions */
+.fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

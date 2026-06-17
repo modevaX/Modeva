@@ -1,0 +1,6 @@
+{
+  "name": "Modeva",
+  "description": "An AI fashion assistant that generates creative, customized outfit suggestions based on style, occasion, and languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
